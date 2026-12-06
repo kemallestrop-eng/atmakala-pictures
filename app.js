@@ -1,5 +1,5 @@
 /* Ubah bagian ini kalau jadwal atau data berubah */
-var CONFIG={jadwal:"Jadwal & lokasi menyusul",waAdmin:"628810257551375",
+var CONFIG={jadwal:"Jadwal & lokasi menyusul",waAdmin:"62810257551375",
 stikers:["Karakter A","Karakter B","Karakter C","Karakter D"],
 paket:[
  {id:"santai",nama:"Paket Santai",harga:5000,isi:["Tiket","Gratis 1 stiker (bebas pilih)"],stiker:1,jajan:false},
