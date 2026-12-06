@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bawa Aku Pergi – Pesan Tiket | Atmakala Pictures</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><b>ATMAKALA PICTURES</b><a class="btn alt" href="#pesan">Pesan tiket</a></header>
+
+<div class="hero">
+ <div>
+  <h1><img src="judul-film.webp" alt="Bawa Aku Pergi"></h1>
+  <ul class="meta"><li>Film pendek</li><li>Desember 2026</li><li id="jadwal"></li></ul>
+  <p>Atmakala Pictures mengundangmu menonton <em>Bawa Aku Pergi</em>. Pilih paketmu, bayar lewat QRIS, lalu kirim bukti bayar. Tiketmu kami proses lewat WhatsApp.</p>
+  <a class="btn" href="#pesan">Pesan sekarang</a>
+ </div>
+ <img class="ticket" src="tiket.webp" alt="Tiket film pendek Bawa Aku Pergi, Atmakala Pictures, Desember 2026">
+</div>
+
+<section id="paket">
+ <h2>Siap menjadi penonton?</h2>
+ <p class="sub">Semua paket sudah termasuk tiket. Tambahan jajan dan stiker ikut sesuai paket.</p>
+ <div class="pk" id="pkGrid"></div>
+</section>
+
+<section id="pesan">
+ <h2>Pesan tiket</h2>
+ <p class="sub">Isi data di bawah. Pesananmu belum terkunci sampai bukti bayar kami terima.</p>
+ <form id="f" novalidate>
+  <fieldset><legend>Paket</legend>
+   <div class="pk" id="pkPick"></div></fieldset>
+  <div class="row">
+   <div><label class="lbl" for="nama">Nama</label><input type="text" id="nama" autocomplete="name"></div>
+   <div><label class="lbl" for="wa">Nomor WhatsApp</label><input type="tel" id="wa" inputmode="tel" placeholder="08xxxxxxxxxx" autocomplete="tel"></div>
+  </div>
+  <div><label class="lbl" for="qty">Jumlah tiket</label><input type="number" id="qty" min="1" max="20" value="1"></div>
+  <fieldset id="snackBox" class="hidden"><legend>Pilih jajan</legend>
+   <div class="chips" id="snack"></div></fieldset>
+  <fieldset id="stkBox"><legend id="stkLegend">Pilih stiker</legend>
+   <div class="chips" id="stk"></div><p class="hint" id="stkHint"></p></fieldset>
+  <div class="total"><span id="totLbl">Total</span><strong id="tot">Rp0</strong></div>
+  <p class="err" id="err" role="alert"></p>
+  <button class="btn" type="submit">Lanjut ke pembayaran</button>
+ </form>
+
+ <div id="pay" class="hidden" aria-live="polite">
+  <div class="sum">
+   <p class="code" id="oCode"></p>
+   <dl id="oDl"></dl>
+   <h3 style="margin:22px 0 6px">Langkah selanjutnya</h3>
+   <ol><li>Scan QRIS dan bayar sesuai total.</li><li>Screenshot bukti bayar.</li><li>Kirim bukti bayar dan detail pesanan lewat WhatsApp.</li></ol>
+   <p><a class="btn" id="waBtn" target="_blank" rel="noopener" href="#">Kirim pesanan ke WhatsApp</a></p>
+   <p><button class="btn alt" type="button" id="back">Ubah pesanan</button></p>
+  </div>
+  <div>
+   <div class="qr"><img src="qris.webp" alt="QRIS Atmakala Pictures"></div>
+   <p class="hint">QRIS atas nama ATMAKALA_PICTURES. Bisa dibayar dari semua aplikasi bank dan e-wallet yang mendukung QRIS.</p>
+  </div>
+ </div>
+</section>
+
+<section>
+ <h2>Poster paket</h2>
+ <img src="poster-paket.webp" alt="Poster paket tiket Santai 5K, Manis 7K, dan Sultan 10K" style="max-width:520px;border-radius:18px">
+</section>
+
+<footer>
+ <p><b>Atmakala Pictures</b><br>WhatsApp: <a href="https://wa.me/628810257551375">+62 881-0257-51375</a> · <a href="https://wa.me/6287772643962">+62 877-7264-3962</a><br>Instagram: @atmakala_pictures</p>
+</footer>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
